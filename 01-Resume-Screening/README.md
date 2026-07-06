@@ -1,25 +1,10 @@
 # Resume Screening
 
-This section focuses on evaluating resumes for AI, Machine Learning, Data Science, and Software Engineering roles.
+This folder contains resources related to AI, ML, and software engineering resume evaluation.
 
-## Topics Covered
+Topics include:
 
-* AI Resume Screening Checklist
-* Must-Have Technical Skills
-* Preferred Skills
-* Resume Red Flags
-* Project Evaluation
-* GitHub Portfolio Review
-* Research Paper Evaluation
-* Candidate Scoring Framework
-
-## Planned Resources
-
-* AI/ML Resume Checklist
-* GenAI Resume Evaluation Guide
-* Data Engineer Resume Checklist
-* MLOps Resume Screening Guide
-* LLM Engineer Resume Review Framework
-* Sample Candidate Evaluation Scorecard
-
-> This section will be continuously updated with practical recruiting insights and structured evaluation frameworks.
+- Resume screening checklist
+- Red flags
+- Candidate evaluation
+- Hiring framework
